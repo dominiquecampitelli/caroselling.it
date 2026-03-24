@@ -1,0 +1,84 @@
+.awards {
+    width: 100%;
+    padding: 0 40px 100px 40px;
+}
+
+.awards__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    >hr {
+        margin-bottom: 24px;
+    }
+}
+
+.awards__content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    >p {
+        color: var(--color-primary);
+    }
+}
+
+.awards__menu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.awards__item__logo {
+    width: fit-content;
+    max-width: 100px;
+    margin-bottom: 16px;
+
+    >img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.awards__item {
+    line-height: 22px;
+}
+
+@media screen and (min-width: 1024px) {
+    .awards {
+        padding: 0 60px 200px 60px;
+    }
+
+    .awards__container>hr {
+        margin-bottom: 49.5px;
+    }
+
+    .awards__content {
+        flex-direction: row;
+        gap: 200px;
+
+        >p {
+            font-size: 31px;
+            line-height: 48.75px;
+        }
+    }
+
+    .awards__menu {
+        display: grid;
+        grid-template-columns: repeat(4, max-content);
+        justify-content: space-between;
+        row-gap: 100px;
+    }
+
+    .awards__item__logo {
+        max-width: 239px;
+        margin-bottom: 32.5px;
+    }
+
+    .awards__item {
+        font-size: 19px;
+        line-height: 25px;
+    }
+}

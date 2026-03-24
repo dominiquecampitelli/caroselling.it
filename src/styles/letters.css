@@ -1,0 +1,165 @@
+.letters {
+    width: 100%;
+    padding: 0 40px 100px 40px;
+}
+
+.letters__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    >hr {
+        margin-bottom: 22px;
+    }
+}
+
+.letters__content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    >button {
+        width: 100%;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #ffffff;
+        border-radius: 100px;
+        font-size: 30px;
+        color: #ffffff;
+        background: none;
+    }
+}
+
+.letters__title {
+    width: 100%;
+    margin-bottom: 73px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    >p {
+        color: var(--color-primary);
+    }
+
+    >h2 {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+}
+
+.letters__box {
+    width: 100%;
+    gap: 35px;
+    display: flex;
+    flex-direction: column;
+}
+
+.letters__card {
+    margin-bottom: 45px;
+    gap: 17px;
+    display: flex;
+    flex-direction: column;
+
+    >img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.letters__card__content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    >h2 {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    >span {
+        font-size: 54px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .letters {
+        padding: 0 60px 200px 60px;
+    }
+
+    .letters__container>hr {
+        margin-bottom: 44.75px;
+    }
+
+    .letters__content {
+        >button {
+            width: 450px;
+            height: 106.5px;
+            align-self: center;
+            font-size: 60px;
+        }
+    }
+
+    .letters__title {
+        margin-bottom: 146.25px;
+        gap: 360px;
+        flex-direction: row;
+
+        >p {
+            font-size: 31px;
+            line-height: 48.75px;
+        }
+
+        >h2 {
+            width: 25%;
+            font-size: 22.5px;
+            line-height: 24px;
+        }
+    }
+
+    .letters__box {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, max-content);
+        justify-content: space-between;
+        row-gap: 45px;
+    }
+
+    .letters__card {
+        width: fit-content;
+        max-width: 625px;
+        margin-bottom: 90px;
+        gap: 34px;
+
+        >img {
+            width: 100%;
+            height: 335.81px;
+        }
+    }
+
+    .letters__card__content {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: unset;
+
+        >h2 {
+            width: 24%;
+            font-size: 22.5px;
+            line-height: 24px;
+        }
+
+        >p {
+            width: 37%;
+            font-size: 20px;
+            line-height: 25px;
+        }
+
+        >span {
+            font-size: 109px;
+        }
+    }
+}

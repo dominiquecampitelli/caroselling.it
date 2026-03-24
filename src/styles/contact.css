@@ -1,0 +1,30 @@
+.contact {
+    width: 100%;
+    padding: 0 40px 100px 40px;
+}
+
+.contact__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    >hr {
+        margin-bottom: 26px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .contact {
+        padding: 0 60px 200px 60px;
+    }
+
+    .contact__content {
+        flex-direction: row;
+        gap: 206px;
+
+        >p {
+            font-size: 31px;
+            line-height: 48.75px;
+        }
+    }
+}

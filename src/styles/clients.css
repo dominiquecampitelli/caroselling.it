@@ -1,0 +1,82 @@
+.clients {
+    width: 100%;
+    padding: 0 40px 100px 40px;
+}
+
+.clients__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    >hr {
+        margin-bottom: 26px;
+    }
+}
+
+.clients__content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    >p {
+        color: var(--color-primary);
+    }
+}
+
+.clients__accordion {
+    width: 100%;
+    gap: 37px;
+    display: flex;
+    flex-direction: column;
+}
+
+.clients__accordion__header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.clients__accordion__card {
+    width: 100%;
+    padding: 28px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.clients__accordion__card__title {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (min-width: 1024px) {
+    .clients {
+        padding: 0 60px 200px 60px;
+    }
+
+    .clients__content {
+        flex-direction: row;
+        gap: 206px;
+
+        >p {
+            font-size: 31px;
+            line-height: 48.75px;
+        }
+    }
+
+    .clients__accordion {
+        gap: 75px;
+    }
+
+    .clients__accordion__card {
+        padding: 57px 0;
+    }
+
+    .clients__accordion__card__title {
+        flex-direction: row;
+        align-items: center;
+    }
+}
